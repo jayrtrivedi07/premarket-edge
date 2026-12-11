@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jayrtrivedi07.github.io/premarket-edge/sitemap.xml
